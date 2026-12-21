@@ -39,13 +39,40 @@ AI          embeddings, RAG                                 active
 
 ## featured projects
 
-| Project | What it does | Stack | Link |
-|---|---|---|---|
-| **GeniPolish** | Removes watermarks from Gemini-generated images in ~1–2s | TypeScript, React | [Demo](https://faizan-2005.github.io/GeniPolish/) · [Code](https://github.com/faizan-2005/GeniPolish) |
-| **Affiliate Panel** | Self-hosted affiliate tracking platform: click tracking, postbacks, fraud detection, reporting | PHP 8, MySQL, Tailwind | [Code](https://github.com/faizan-2005/affiliate) |
-| **OXO** | Clean, mobile-first Tic Tac Toe with 1P vs BOT, sound and responsive UI | Next.js, TypeScript, Tailwind | [Play](https://faizan.is-a.dev/oxo-game/) · [Code](https://github.com/faizan-2005/oxo-game) |
-| **Telegram Alert** | Serverless endpoint that sends formatted Telegram alerts on GET | Node.js, Vercel | [Code](https://github.com/faizan-2005/telegram-alert) |
-| **IPTV Player Free** | Player-only IPTV app — bring your own playlist | Flutter, Next.js, hls.js | [Code](https://github.com/faizan-2005/iptv-player-free) |
+### GeniPolish
+
+Open-source tool that removes watermarks from Gemini-generated images in ~1–2 seconds. Focused on speed and minimal UI friction.
+
+`TypeScript` · `React`
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-22c55e?style=for-the-badge&logo=googlechrome&logoColor=white)](https://faizan-2005.github.io/GeniPolish/)
+[![Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/faizan-2005/GeniPolish)
+
+### OXO
+
+Clean, mobile-first Tic Tac Toe with 1P vs BOT, sound and responsive UI.
+
+`Next.js` · `TypeScript` · `Tailwind`
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-22c55e?style=for-the-badge&logo=googlechrome&logoColor=white)](https://faizan.is-a.dev/oxo-game/)
+[![Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/faizan-2005/oxo-game)
+
+### IPTV Player Free
+
+Player-only IPTV app — bring your own playlist. Flutter for Android, Next.js + hls.js for web.
+
+`Flutter` · `Next.js` · `hls.js`
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-22c55e?style=for-the-badge&logo=googlechrome&logoColor=white)](https://faizan.is-a.dev/iptv-player-free/)
+[![Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/faizan-2005/iptv-player-free)
+
+### Affiliate Panel
+
+Self-hosted affiliate tracking platform: click tracking, postbacks, fraud detection and reporting.
+
+`PHP 8` · `MySQL` · `Tailwind`
+
+[![Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/faizan-2005/affiliate)
 
 ## activity
 
