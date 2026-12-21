@@ -44,7 +44,6 @@ AI          embeddings, RAG                                 active
 | **GeniPolish** | Removes watermarks from Gemini-generated images in ~1–2s | TypeScript, React | [Demo](https://faizan-2005.github.io/GeniPolish/) · [Code](https://github.com/faizan-2005/GeniPolish) |
 | **Affiliate Panel** | Self-hosted affiliate tracking platform: click tracking, postbacks, fraud detection, reporting | PHP 8, MySQL, Tailwind | [Code](https://github.com/faizan-2005/affiliate) |
 | **OXO** | Clean, mobile-first Tic Tac Toe with 1P vs BOT, sound and responsive UI | Next.js, TypeScript, Tailwind | [Play](https://faizan.is-a.dev/oxo-game/) · [Code](https://github.com/faizan-2005/oxo-game) |
-| **Ledger OS** | Local-first daily habit, task and money tracker — no server, no account | Vanilla JS, localStorage | [Code](https://github.com/faizan-2005/progress-tracker) |
 | **Telegram Alert** | Serverless endpoint that sends formatted Telegram alerts on GET | Node.js, Vercel | [Code](https://github.com/faizan-2005/telegram-alert) |
 | **IPTV Player Free** | Player-only IPTV app — bring your own playlist | Flutter, Next.js, hls.js | [Code](https://github.com/faizan-2005/iptv-player-free) |
 
