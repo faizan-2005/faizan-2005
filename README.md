@@ -31,6 +31,7 @@ Web         TypeScript, React, Next.js, Node.js, Express    production
 Firmware    C/C++, ESP32, ESP8266                           production
 Database    MongoDB                                         production
 Mobile      React Native                                    stable
+Desktop     C#, WinForms, .NET Framework                     stable
 Systems     Rust                                            learning
 AI          embeddings, RAG                                 active
 ```
@@ -66,19 +67,22 @@ Player-only IPTV app — bring your own playlist. Flutter for Android, Next.js +
 [![Live Demo](https://img.shields.io/badge/Live_Demo-22c55e?style=for-the-badge&logo=googlechrome&logoColor=white)](https://faizan.is-a.dev/iptv-player-free/)
 [![Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/faizan-2005/iptv-player-free)
 
-### Affiliate Panel
+### RAM Clear
 
-Self-hosted affiliate tracking platform: click tracking, postbacks, fraud detection and reporting.
+Lightweight Windows memory cleaner in C# / WinForms: live memory usage, one-click trim, optional standby purge (admin), auto-clean and light / dark / system themes.
 
-`PHP 8` · `MySQL` · `Tailwind`
+`C#` · `.NET` · `WinForms`
 
-[![Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/faizan-2005/affiliate)
+[![Download](https://img.shields.io/badge/Download-0016D7?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/faizan-2005/ram-clear/releases)
+[![Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/faizan-2005/ram-clear)
 
 ## activity
 
 <div align="center">
 
-![GitHub Contribution Graph](https://github-contributions-api.deno.dev/faizan-2005.svg?bg=0d1117&font-color=c9d1d9&no-total=true&no-legend=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=faizan-2005&show_icons=true&theme=dark&hide_border=true&include_all_commits=true&rank_icon=github)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=faizan-2005&theme=dark&hide_border=true)
 
 </div>
 
